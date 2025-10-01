@@ -1,0 +1,39 @@
+<div class="container">
+  <!-- Header -->
+  <header class="header">
+    <h1 class="title">Welcome, User</h1>
+    <button class="logout-btn">Logout</button>
+  </header>
+
+  <!-- Stats Section -->
+  <div class="stats-section">
+    <div class="stat-card">
+      <h2 class="stat-title">Tasks Completed</h2>
+      <p class="stat-value green">12</p>
+    </div>
+    <div class="stat-card">
+      <h2 class="stat-title">Pending Tasks</h2>
+      <p class="stat-value yellow">8</p>
+    </div>
+    <div class="stat-card">
+      <h2 class="stat-title">Leaves Approved</h2>
+      <p class="stat-value blue">3</p>
+    </div>
+    <div class="stat-card">
+      <h2 class="stat-title">Pending Leaves</h2>
+      <p class="stat-value orange">2</p>
+    </div>
+  </div>
+
+  <!-- Charts Section -->
+  <div class="charts-section">
+   <div class="chart-container">
+  <canvas baseChart
+    [data]="barChartData"
+    [options]="barChartOptions"
+    [type]="barChartType">
+  </canvas>
+</div>
+    <div class="chart-box">Chart Area 2</div>
+  </div>
+</div>

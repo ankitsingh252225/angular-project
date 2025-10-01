@@ -1,0 +1,14 @@
+{
+"users": [
+{ "id": 1, "email": "admin@company.com", "password": "admin123", "role": "admin", "name": "Admin User", "token": "admin-token-xyz" },
+{ "id": 2, "email": "user@company.com", "password": "user123", "role": "user", "name": "Normal User", "token": "user-token-xyz" }
+],
+"todos": [
+{ "id": 1, "title": "Fix bug #123", "completed": false, "dueDate": "2025-10-01" },
+{ "id": 2, "title": "Write docs", "completed": true, "dueDate": "2025-09-20" }
+],
+"leaves": [
+{ "id": 1, "userId": 2, "type": "Sick", "date": "2025-09-22", "reason": "Fever", "status": "Pending" },
+{ "id": 2, "userId": 2, "type": "Annual", "date": "2025-09-25", "reason": "Vacation", "status": "Approved" }
+]
+}
